@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#16a34a">
+  <meta name="description" content="InsuranceCase — clear, practical insurance guides on health, life, auto, home, and travel insurance, plus real-case claim advice. Unique content for everyday readers.">
+  <title data-i18n="meta_title">InsuranceCase — Practical Insurance Guides</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#top" data-i18n="a11y_skip_to_content">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="topbarNav">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">IC</span>
+        <span class="brand-name">Insurance<span>Case</span></span>
+      </a>
+      <nav class="topbar-nav" id="topbarNav" aria-label="Main">
+        <button class="nav-link is-active" id="nav-home" type="button" data-tab="home" aria-selected="true" data-i18n="nav_home">Home</button>
+        <button class="nav-link" id="nav-guides" type="button" data-tab="guides" aria-selected="false" data-i18n="nav_guides">Guides</button>
+        <button class="nav-link" type="button" data-category-link="health" data-i18n="guides_filter_health">Health</button>
+        <button class="nav-link" type="button" data-category-link="claims" data-i18n="guides_filter_claims">Claims</button>
+        <button class="nav-link" id="nav-about" type="button" data-tab="about" aria-selected="false" data-i18n="nav_about">About</button>
+        <button class="nav-link" id="nav-contact" type="button" data-tab="contact" aria-selected="false" data-i18n="nav_contact">Contact</button>
+      </nav>
+      <button class="search-toggle" id="searchToggle" type="button" data-i18n-aria-label="guides_search_label">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="ad-banner" role="complementary" data-i18n="ad_label">Advertisement</div>
+
+  <div class="page-shell">
+    <main id="top" class="page-main">
+      <!-- HOME -->
+      <section id="tab-home" class="tab-panel" role="tabpanel" aria-labelledby="featuredTitle">
+        <article class="featured-card" aria-labelledby="featuredTitle">
+          <div class="featured-media" id="featuredMedia" aria-hidden="true">
+            <span class="featured-letter" id="featuredLetter">E</span>
+          </div>
+          <div class="featured-body">
+            <span class="featured-badge" data-i18n="featured_badge">Featured Guide</span>
+            <h1 class="featured-title" id="featuredTitle"></h1>
+            <p class="featured-summary" id="featuredSummary"></p>
+            <p class="featured-meta" id="featuredMeta"></p>
+          </div>
+          <div class="featured-nav">
+            <button class="featured-arrow" id="featuredPrev" type="button" data-i18n-aria-label="featured_prev" aria-label="Previous featured guide">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="featured-arrow" id="featuredNext" type="button" data-i18n-aria-label="featured_next" aria-label="Next featured guide">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <div class="topic-grid" id="topicGrid"></div>
+
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="home_title">Featured guides</h2>
+          <button class="see-all" id="seeAllGuides" type="button" data-i18n="home_see_all">See all</button>
+        </div>
+        <div class="guides-grid" id="featuredGrid"></div>
+
+        <div class="newsletter-card">
+          <div class="newsletter-text">
+            <h2 data-i18n="newsletter_title">Get one practical money tip a week</h2>
+            <p data-i18n="newsletter_text">Join readers who want a short, no-fluff money tip every week. Unsubscribe anytime.</p>
+          </div>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <label class="sr-only" for="newsletterEmail" data-i18n="newsletter_email_label">Email address</label>
+            <input id="newsletterEmail" type="email" required autocomplete="email" data-i18n-placeholder="newsletter_placeholder" placeholder="you@example.com">
+            <button class="primary-button" type="submit" data-i18n="newsletter_subscribe">Subscribe</button>
+          </form>
+          <p class="newsletter-status" id="newsletterStatus" role="status" aria-live="polite" hidden></p>
+        </div>
+      </section>
+
+      <!-- GUIDES -->
+      <section id="tab-guides" class="tab-panel" role="tabpanel" aria-labelledby="nav-guides" hidden>
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="guides_title">All guides</h2>
+        </div>
+        <p class="guides-intro" data-i18n="guides_intro">Short, practical explainers on personal finance — written in plain language, updated regularly.</p>
+        <div class="guides-filters" role="group" aria-label="Filter guides by category">
+          <button class="guides-filter is-active" type="button" data-category="all" data-i18n="guides_filter_all">All</button>
+          <button class="guides-filter" type="button" data-category="basics" data-i18n="guides_filter_basics">Basics</button>
+          <button class="guides-filter" type="button" data-category="health" data-i18n="guides_filter_health">Health</button>
+          <button class="guides-filter" type="button" data-category="life" data-i18n="guides_filter_life">Life</button>
+          <button class="guides-filter" type="button" data-category="auto" data-i18n="guides_filter_auto">Auto</button>
+          <button class="guides-filter" type="button" data-category="home" data-i18n="guides_filter_home">Home</button>
+          <button class="guides-filter" type="button" data-category="travel" data-i18n="guides_filter_travel">Travel</button>
+          <button class="guides-filter" type="button" data-category="claims" data-i18n="guides_filter_claims">Claims</button>
+        </div>
+        <div class="guides-search">
+          <label class="guides-search-label" for="guidesSearchInput" data-i18n="guides_search_label">Search guides</label>
+          <input id="guidesSearchInput" class="guides-search-input" type="search" data-i18n-placeholder="guides_search_placeholder" placeholder="Search guides..." autocomplete="off">
+        </div>
+        <div class="guides-grid" id="guidesGrid"></div>
+        <p class="guides-empty" id="guidesEmpty" data-i18n="guides_no_results" hidden>No guides match your search.</p>
+      </section>
+
+      <!-- GUIDE DETAIL -->
+      <section id="tab-guide-detail" class="tab-panel" role="tabpanel" aria-labelledby="guideDetailTitle" hidden>
+        <nav class="guide-breadcrumb" aria-label="Breadcrumb">
+          <button class="guide-breadcrumb-link" id="breadcrumbGuides" type="button" data-i18n="guides_title">All guides</button>
+          <span class="guide-breadcrumb-sep" aria-hidden="true">/</span>
+          <span class="guide-breadcrumb-current" id="breadcrumbCurrent"></span>
+        </nav>
+        <button class="ghost-button guide-back" id="guideBackButton" type="button" data-i18n="guides_back">Back to guides</button>
+        <article class="guide-article">
+          <p class="guide-meta" id="guideMeta"></p>
+          <h1 id="guideDetailTitle"></h1>
+          <p class="guide-lede" id="guideLede"></p>
+          <div class="guide-stats" id="guideStats"></div>
+          <div id="guideBody"></div>
+        </article>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="tab-about" class="tab-panel" role="tabpanel" aria-labelledby="aboutTitle" hidden>
+        <div class="section-head">
+          <h2 class="section-title" id="aboutTitle" data-i18n="about_title">About FinanceHub</h2>
+        </div>
+        <article class="guide-article">
+          <h3 data-i18n="about_what_heading">What is FinanceHub?</h3>
+          <p data-i18n="about_what_body">FinanceHub is a free, no-signup library of practical personal finance guides. We write in plain language so everyday readers can understand budgeting, saving, investing, credit, and retirement — without jargon or sales pitches.</p>
+          <h3 data-i18n="about_why_heading">Why it exists</h3>
+          <p data-i18n="about_why_body">Most finance content is either too shallow to be useful or too technical to read. FinanceHub sits in the middle: short, specific, and actionable. Every guide is written to be read in under ten minutes and applied the same day.</p>
+          <h3 data-i18n="about_features_heading">What you can do</h3>
+          <p data-i18n="about_features_body">Read practical guides on budgeting, saving, investing, credit, debt, retirement, and home finance. Every guide includes stats, FAQs, and a clear next step.</p>
+          <h3 data-i18n="about_privacy_heading">Privacy by design</h3>
+          <p data-i18n="about_privacy_body">FinanceHub is built with privacy as a default. There is no account, no login, no email collection beyond the newsletter signup, and no tracking. Your reading preferences are stored locally in your browser. Nothing is sent to a server.</p>
+          <h3 data-i18n="about_disclaimer_heading">Not financial advice</h3>
+          <p data-i18n="about_disclaimer_body">FinanceHub is an educational resource. It is not a financial advisor, broker, or planner. Nothing on this site is financial, legal, or tax advice. Always consult a licensed professional before making financial decisions.</p>
+          <h3 data-i18n="about_contact_heading">Contact</h3>
+          <p><span data-i18n="about_contact_body">Questions, feedback, or corrections? Email us at</span> <a href="mailto:insurancecase@gmail.com">insurancecase@gmail.com</a>.</p>
+        </article>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="tab-contact" class="tab-panel" role="tabpanel" aria-labelledby="contactTitle" hidden>
+        <div class="section-head">
+          <h2 class="section-title" id="contactTitle" data-i18n="contact_title">Contact us</h2>
+        </div>
+        <article class="guide-article">
+          <p data-i18n="contact_intro">Questions, feedback, or corrections? Send us a message — we read every one.</p>
+          <form id="contactForm" class="form-panel" novalidate>
+            <div class="form-grid">
+              <label><span data-i18n="contact_name">Name</span><input id="contactName" type="text" autocomplete="name" data-i18n-placeholder="contact_name_placeholder" placeholder="Your name"></label>
+              <label><span data-i18n="contact_email">Email</span><input id="contactEmail" type="email" autocomplete="email" data-i18n-placeholder="contact_email_placeholder" placeholder="you@example.com"></label>
+              <label class="span-2"><span data-i18n="contact_message">Message</span><textarea id="contactMessage" rows="5" data-i18n-placeholder="contact_message_placeholder" placeholder="How can we help?"></textarea></label>
+            </div>
+            <p class="form-error" id="contactError" role="alert" hidden></p>
+            <p class="status-line" id="contactStatus" role="status" aria-live="polite" hidden></p>
+            <div class="form-actions">
+              <button class="primary-button" type="submit" data-i18n="contact_send">Send message</button>
+            </div>
+          </form>
+          <h3 data-i18n="contact_direct_heading">Or email us directly</h3>
+          <p><a href="mailto:insurancecase@gmail.com">insurancecase@gmail.com</a></p>
+        </article>
+      </section>
+
+      <!-- PRIVACY -->
+      <section id="tab-privacy" class="tab-panel" role="tabpanel" aria-labelledby="privacyTitle" hidden>
+        <div class="section-head">
+          <h2 class="section-title" id="privacyTitle" data-i18n="privacy_title">Privacy Policy</h2>
+        </div>
+        <article class="guide-article">
+          <h3 data-i18n="privacy_what_heading">What we collect</h3>
+          <p data-i18n="privacy_what_body">FinanceHub does not collect personal information beyond the email address you provide in the newsletter signup. We do not use cookies for tracking, and we do not share your data with third parties.</p>
+          <h3 data-i18n="privacy_storage_heading">Local storage</h3>
+          <p data-i18n="privacy_storage_body">Your reading preferences and newsletter signup are stored locally in your browser using the platform's storage API. This data never leaves your device. You can clear it at any time by clearing your browser storage.</p>
+          <h3 data-i18n="privacy_ads_heading">Advertising</h3>
+          <p data-i18n="privacy_ads_body">This site may display ads through Google AdSense. Google may use cookies and similar technologies to serve ads based on your prior visits to this site or other sites on the internet. You can opt out of personalized ads by visiting Google's Ad Settings.</p>
+          <h3 data-i18n="privacy_cookies_heading">Cookies</h3>
+          <p data-i18n="privacy_cookies_body">FinanceHub does not set cookies. Google AdSense may set cookies on your device to serve ads. You can opt out of personalized ads by visiting Google's Ad Settings.</p>
+          <h3 data-i18n="privacy_contact_heading">Contact</h3>
+          <p><span data-i18n="privacy_contact_body">Questions about this policy? Email us at</span> <a href="mailto:insurancecase@gmail.com">insurancecase@gmail.com</a>.</p>
+        </article>
+      </section>
+
+      <!-- TERMS -->
+      <section id="tab-terms" class="tab-panel" role="tabpanel" aria-labelledby="termsTitle" hidden>
+        <div class="section-head">
+          <h2 class="section-title" id="termsTitle" data-i18n="terms_title">Terms of Use</h2>
+        </div>
+        <article class="guide-article">
+          <h3 data-i18n="terms_not_advice_heading">Not financial advice</h3>
+          <p data-i18n="terms_not_advice_body">FinanceHub is an educational resource. It is not a financial advisor, broker, or planner. Nothing on this site is financial, legal, or tax advice. Always consult a licensed professional before making financial decisions.</p>
+          <h3 data-i18n="terms_liability_heading">Liability</h3>
+          <p data-i18n="terms_liability_body">FinanceHub is provided "as is" without warranty of any kind. We are not liable for losses, damages, or consequences arising from use of this site.</p>
+          <h3 data-i18n="terms_data_heading">Data</h3>
+          <p data-i18n="terms_data_body">Your data is stored locally in your browser. We do not have access to your reading preferences or any other personal data. You are responsible for backing up your data.</p>
+          <h3 data-i18n="terms_changes_heading">Changes</h3>
+          <p data-i18n="terms_changes_body">These terms may be updated at any time. The latest version is always available on this page. Continued use of FinanceHub means you accept the current terms.</p>
+          <h3 data-i18n="terms_contact_heading">Contact</h3>
+          <p><span data-i18n="terms_contact_body">Questions about these terms? Email us at</span> <a href="mailto:insurancecase@gmail.com">insurancecase@gmail.com</a>.</p>
+        </article>
+      </section>
+    </main>
+
+    <!-- RIGHT SIDEBAR -->
+    <aside class="right-sidebar" aria-label="Sidebar">
+      <div class="side-ad" role="complementary" data-i18n="ad_label">Advertisement</div>
+
+      <div class="side-card">
+        <h2 class="side-title" data-i18n="popular_title">Popular Posts</h2>
+        <ol class="popular-list" id="popularList"></ol>
+      </div>
+
+      <div class="side-card">
+        <h2 class="side-title" data-i18n="sidebar_topics_title">Topics</h2>
+        <div class="side-topics" id="sidebarTopics"></div>
+      </div>
+
+      <div class="side-card">
+        <h2 class="side-title" data-i18n="sidebar_about_title">About</h2>
+        <p class="side-about" data-i18n="sidebar_about_text">FinanceHub is a free library of practical personal finance guides — written in plain language, no jargon, no sales pitches.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">IC</span>
+          <span class="brand-name">Insurance<span>Case</span></span>
+        </a>
+        <p class="footer-disclaimer" data-i18n="footer_disclaimer">Educational content only — not insurance advice.</p>
+      </div>
+      <div class="footer-links">
+        <button class="footer-link" id="footerPrivacyButton" type="button" data-i18n="footer_privacy">Privacy Policy</button>
+        <button class="footer-link" id="footerTermsButton" type="button" data-i18n="footer_terms">Terms of Use</button>
+        <button class="footer-link" id="footerContactButton" type="button" data-i18n="nav_contact">Contact</button>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
