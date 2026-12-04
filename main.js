@@ -1,6 +1,24 @@
 import { GUIDES } from './guides.js';
+import { EN } from './i18n-fallback.js';
 
-const t = (key, values) => window.miniappI18n?.t(key, values) ?? key;
+// Use the platform i18n service when available (miniapps.ai preview);
+// otherwise fall back to the built-in English dictionary (static deploy, e.g. Vercel).
+function translate(key, values) {
+  const service = window.miniappI18n;
+  if (service && typeof service.t === 'function') {
+    const translated = service.t(key, values);
+    if (translated && translated !== key) return translated;
+  }
+  let text = Object.prototype.hasOwnProperty.call(EN, key) ? EN[key] : key;
+  if (values) {
+    for (const [name, value] of Object.entries(values)) {
+      text = text.split(`{${name}}`).join(String(value));
+    }
+  }
+  return text;
+}
+
+const t = translate;
 
 const els = {};
 const state = { activeGuide: null, activeCategory: 'all', featuredIndex: 0 };
