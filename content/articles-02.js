@@ -1,275 +1,207 @@
 export default [
   {
-    slug: 'insurance-coverage-gap-audit',
-    title: 'How to Find an Insurance Coverage Gap Before It Becomes a Loss',
+    slug: 'insurance-exclusion-reading-method',
+    title: 'A Five-Step Method for Reading Insurance Exclusions',
     category: 'insurance',
-    summary: 'A practical gap-audit method for finding exclusions, low limits, missing locations, and risks that your current policies never cover.',
-    minutes: 10,
-    updated: '2026-12-12',
-    body: `An insurance coverage gap is a risk that your policies do not cover, cover only partly, or cover under a condition you cannot meet. Gaps are easy to miss because people often remember the product name but not the limits and exclusions inside it.
-
-A coverage-gap audit is not a search for the most expensive policy. It is a comparison between your real life and the protection your contracts actually provide. The goal is to find important losses that would be difficult to pay yourself.
-
-## Start with a risk inventory
-
-List the people, property, income, activities, and liabilities that matter to you. Include your home or rental, vehicles, electronics, tools, dependants, business work, travel, health needs, loans, and digital assets. Then write what could go wrong: theft, fire, illness, disability, a lawsuit, a long interruption of income, or damage caused to another person.
-
-Do not limit the list to dramatic events. A temporary loss of use, a professional mistake, or a stolen work laptop can create a large financial problem even when nobody is seriously injured.
-
-## Compare the inventory with each policy
-
-For each risk, record the policy that responds, the limit, deductible, waiting period, important exclusion, and evidence required. Write “none” when no policy responds. A blank answer is useful because it shows where you may need savings, risk reduction, or specialist advice.
-
-Look beyond the main limit. A home contents policy may have a small limit for jewellery or business equipment. A health plan may exclude a provider outside its network. A travel policy may exclude the activity that is the main purpose of the trip.
-
-## Gaps that appear often
-
-- Underinsurance caused by using a market value instead of a rebuild or replacement estimate.
-- Personal policies that exclude business use, short-term letting, or professional activity.
-- Valuable items covered only up to a small category limit.
-- Flood, earthquake, subsidence, or other natural events excluded from standard cover.
-- A life policy with an outdated beneficiary or an amount too small for current debts.
-- Income protection that has a waiting period longer than available savings.
-- Travel insurance bought after a cancellation risk was already known.
-- A liability limit that is too low for the size of a realistic claim.
-
-A gap does not always require another policy. You might reduce the risk, build a sinking fund, change a contract, or decide knowingly to self-insure a small loss.
-
-## Ask better questions
-
-Instead of asking an insurer, “Am I fully covered?”, ask specific scenario questions: “If a storm damages the roof and water ruins my laptop, which parts are covered?” “If I work from home and a client visits, which policy responds?” “If I cannot work for six months, when would income payments start?”
-
-Request the answer in writing and save the policy section or endorsement that supports it. A verbal explanation can be useful, but the contract controls the claim.
-
-## Prioritise the gaps
-
-Rank each gap by possible financial severity, likelihood, and the cost of closing it. A high-severity loss that could bankrupt the household should receive more attention than a small inconvenience. Liability and income risks can be more important than replacing a low-value item.
-
-Avoid spending on add-ons that duplicate another policy while leaving a major uncovered risk untouched. Review the audit after a move, new job, marriage, divorce, birth, large purchase, or business change.
-
-A gap audit is simply a disciplined question: if this happened tomorrow, which account would pay? If the answer is unclear, investigate before you need to make a claim.
-
-## Turn the audit into an action list
-
-Give each gap four scores from one to five: possible financial severity, likelihood, time to recover, and cost of fixing it. A missing liability limit may score high on severity even if the event feels unlikely. A small electronics sub-limit may score lower and be handled through savings instead.
-
-Then choose one action for each priority: obtain a quote, request an endorsement, raise a limit, document a value, improve a control, create a reserve, or consciously accept the risk. Add an owner and a review date. An audit that ends as a spreadsheet with no decision has not yet reduced the gap.
-
-Re-run the list after a move, new contract, home renovation, business launch, birth, separation, or major loan. Those events change the risk faster than a standard annual renewal often reveals.`,
-  },
-  {
-    slug: 'life-insurance-beneficiary-mistakes',
-    title: 'Life Insurance Beneficiary Mistakes That Can Delay Payment',
-    category: 'insurance',
-    summary: 'How beneficiary designations work, why outdated names cause trouble, and what to review after marriage, divorce, or a family change.',
-    minutes: 10,
-    updated: '2026-12-12',
-    body: `A beneficiary is the person or organisation named to receive life-insurance proceeds after the insured person's death. The designation can be more important than the policyholder expects because it may control payment even when a will says something different, subject to local law and the policy contract.
-
-A policy with enough cover can still create a delay if the beneficiary is missing, cannot be identified, or no longer reflects the policyholder's wishes. Reviewing beneficiaries is a small task with a large potential effect.
-
-## Primary and contingent beneficiaries
-
-A primary beneficiary receives the benefit first. A contingent, secondary, or backup beneficiary receives it if the primary beneficiary has died, refuses the benefit, or cannot receive it under the contract. Naming a backup can prevent the proceeds from being paid to the estate or held while a legal process is completed.
-
-Some forms allow percentages, while others allow equal shares or specific amounts. Check that the percentages add up correctly. Do not assume “my children” identifies everyone in the way you intend; the form's definitions and local law matter.
-
-## Common mistakes
-
-People often name an ex-partner, an employer plan beneficiary, a deceased parent, or a minor child and never update it. A divorce may or may not automatically change a beneficiary depending on the jurisdiction and policy. A new marriage or child does not automatically create a designation.
-
-Naming a minor directly can create a problem because the child may not be able to receive the money without a guardian, court process, or trust arrangement. Naming a person with a disability can also affect means-tested benefits in some places. Ask a qualified estate professional about the appropriate structure rather than guessing.
-
-A beneficiary who has changed their name may still be identifiable, but inconsistent details can slow verification. Keep names, dates of birth, addresses, and relationship information current where the form requests them.
-
-## Beneficiary versus will
-
-A will and a beneficiary form may control different assets. The beneficiary form can override the general instructions in a will for the policy proceeds. Do not assume that updating the will automatically updates the insurer's records.
-
-After a major life event, review both documents and confirm directly with the insurer that the new designation was received. Keep the confirmation, not only a copy of the form you submitted.
-
-## How to do a beneficiary review
-
-1. List every life, pension, retirement, and employer benefit account.
-2. Find the current beneficiary record for each one.
-3. Confirm primary and backup names, shares, and identifying details.
-4. Check whether a trust, estate, or specialist advice is needed.
-5. Submit changes through the official provider channel.
-6. Request written confirmation and store it securely.
-7. Tell a trusted person where the policy information can be found.
-
-Review after marriage, divorce, a birth, a death, a major relationship change, or a change in estate plan. An annual review is a useful habit even when nothing obvious has changed.
-
-Beneficiary planning is not only about who receives money. It is about helping the right person receive it with the least avoidable delay and confusion. Ask the insurer what its claim team will require, and seek local legal or financial advice for complex families.
-
-## A scenario to test your designation
-
-Imagine the primary beneficiary dies before the policyholder, one child is a minor, and another child lives in a different country. Ask what happens under the current form if that scenario occurs. The answer may depend on whether shares are per capita or per stirpes, whether a trust is named, and whether the insurer can verify each claimant. These terms are not interchangeable, so obtain local advice rather than copying a form from the internet.
-
-Also check employer-provided policies separately. A workplace beneficiary form may be held by the plan administrator rather than the insurer that holds your personal policy. Keep confirmation from each provider and tell a trusted person where the records are stored, without sharing account passwords.
-
-## Claim-ready information
-
-Keep the policy number, insurer contact, beneficiary confirmation, identification requirements, and any trust or estate documents in one secure folder. This does not replace legal advice, but it reduces the delay caused by family members searching through scattered emails during a difficult period.`,
-  },
-  {
-    slug: 'vacant-home-insurance-clause',
-    title: 'Vacancy and Unoccupancy Clauses: The Home-Insurance Detail People Miss',
-    category: 'insurance',
-    summary: 'Why a home left empty can change its cover, how notification rules work, and the steps to take before an extended absence.',
+    summary: 'A practical way to turn dense exclusion wording into real-life questions before you rely on a policy for a serious loss.',
     minutes: 9,
-    updated: '2026-12-12',
-    body: `A standard home policy may assume that someone lives in the property and notices leaks, break-ins, heating failures, or smoke quickly. When a home is empty for an extended period, the insurer may treat the risk differently. The policy might use the words vacant or unoccupied, and the difference can affect coverage.
+    updated: '2026-12-15',
+    body: `An exclusion is a rule that removes, limits, or changes coverage. It may appear in the main policy, an endorsement, a schedule, or a definition. Reading exclusions is difficult because the important words are often connected to conditions and exceptions several paragraphs away.
 
-The exact number of days and consequences vary. Never rely on a general internet rule; check the policy and notify the insurer before the absence begins.
+The aim is not to become a lawyer. It is to identify the event, property, activity, or circumstance that the policy may not respond to, then ask a precise question before a loss occurs.
 
-## Vacant versus unoccupied
+## Step one: find the subject
 
-In everyday language, both words mean empty, but policies may define them differently. A vacant property may have no furniture or no intention of being lived in. An unoccupied property may still contain belongings but have no regular resident. The contract's definition controls.
+Underline what the exclusion is about: water, theft, business activity, maintenance, intentional damage, a vehicle use, a medical condition, or a type of person. Then find the action words. “Does not cover,” “arising from,” “caused by,” and “contributed to” can create different practical results.
 
-A temporary holiday, hospital stay, renovation, probate process, or second-home arrangement can trigger a notification rule even if you still own and intend to use the property. Some policies allow a limited absence if the home is checked regularly; others require a special endorsement after a set period.
+Step two is to find the exceptions. An exclusion may return limited cover for resulting damage, emergency services, or a specified cause. Do not stop at the bold heading. Read the paragraphs before and after it.
 
-## Why insurers care
+## Test the wording with a scenario
 
-An empty property can have a higher theft, vandalism, water, fire, and maintenance risk. A small leak may continue for weeks. A frozen pipe or failed heating system can cause major damage before anyone notices. Burglars may also identify a predictable absence.
+Turn the clause into a sentence about your life. If the policy excludes loss caused by business use, ask whether a laptop stolen from a home office, a client injury, and a delivery trip are treated the same way. If it excludes gradual seepage, ask how a sudden pipe failure is distinguished from long-term moisture.
 
-For that reason, an insurer may add conditions such as draining water systems, maintaining heat, shutting off utilities, arranging inspections, installing alarms, or keeping a record of visits.
+Write down the exact facts that would change the answer. These can include who used the property, how long it was empty, how the damage began, and what maintenance was completed.
 
-## What to do before leaving
+## Check related definitions and endorsements
 
-Contact the insurer or broker and explain the dates, reason for the absence, who will inspect the property, and any renovation or letting plans. Ask whether the current policy remains valid, whether an endorsement is needed, and whether the deductible or exclusions change.
+Definitions can narrow ordinary words. An endorsement can add, remove, or replace a standard exclusion. The schedule can show a special limit or deductible. Use the policy version and effective date that apply to the risk, not a sample wording found online.
 
-Create a written property checklist: secure doors and windows, test alarms, arrange mail collection, set safe heating, protect pipes, turn off water when appropriate, and give a trusted person emergency contacts. Do not perform a step that conflicts with the policy; for example, shutting off heat in a freezing climate may create a different risk.
+Ask for a written explanation with the clause number. If the answer is important to a home purchase, business contract, or professional obligation, get advice from a qualified local adviser. A verbal “you should be fine” is not a substitute for the contract.
 
-Keep inspection records with dates, photographs, meter readings, and notes about any problem found. A neighbour checking occasionally may not satisfy a “weekly inspection” condition unless the insurer accepts that arrangement.
+Keep a one-page exclusion log: clause, real-life scenario, answer, evidence, and review date. It is one of the fastest ways to turn unread policy language into a decision.
 
-## Renovation and sale situations
+## Compare cause, damage, and responsibility
 
-A home undergoing major renovation can be treated differently from a normal unoccupied home. Construction materials, open walls, temporary wiring, contractors, and theft exposure may require a renovation or builders-risk policy. Tell the insurer before work begins.
+For each scenario, separate the original cause from the resulting damage and from any duty to prevent further loss. A pipe may fail suddenly, damage may spread gradually, and a delayed repair may create a separate dispute. Ask the provider to address each stage rather than giving a yes-or-no answer to the whole story.
 
-A property waiting for sale or probate can remain empty longer than expected. Review the cover rather than assuming the original policy continues unchanged.
+If the wording is unclear, preserve the exact policy version, endorsement, and effective date. Do not rely on a sample policy or an online summary that omits definitions. The worksheet is useful because it shows what must be clarified before a purchase or a claim, not because it predicts a guaranteed outcome.
 
-## If a loss happens
+## Use a clause worksheet
 
-Notify the insurer promptly and take reasonable steps to prevent further damage. Keep evidence of inspections and communications. If a claim is questioned because the property was empty, ask for the exact policy wording and condition relied upon.
+Copy the exclusion into a private note and mark five items: the subject, the trigger words, the exception, the related definition, and the evidence that would prove the facts. Then write two versions of the same event. For example, “water entered through a damaged roof during a storm” is a different fact pattern from “water entered through a roof that had leaked gradually for months.” The distinction may affect causation, maintenance, and resulting-damage wording.
 
-Vacancy is not automatically a reason for a claim denial, but it can change the contract. Honest notice before an absence is usually safer than hoping the insurer never finds out.
+Ask the insurer or broker to answer three separate questions: Is the cause excluded? Is resulting damage treated differently? What evidence would be needed? Keeping those questions separate avoids accepting a broad verbal statement as the final coverage position.
 
-## Put the inspection plan in writing
+## Know when to stop self-interpreting
 
-Create a log with the visitor's name, date, arrival condition, temperature or meter reading where relevant, alarm status, signs of leaks or damage, and photographs of anything unusual. Give the visitor a clear escalation plan: who to call, what emergency work they may authorise, and how to protect evidence.
-
-Ask the insurer whether an inspection counts if the visitor only walks around the outside, whether severe weather changes the frequency, and whether contractors can perform the checks during renovation. A condition that says “regularly” may need clarification before the property is left empty.
-
-If the absence extends beyond the original dates, notify the insurer again. A temporary plan can become a different risk when a sale, probate process, or renovation runs late.`,
+If an exclusion affects a business contract, professional liability, health treatment, a large property purchase, or a legal deadline, preserve the wording and obtain qualified local advice. A plain-English summary is a preparation tool, not a substitute for the contract or jurisdiction-specific interpretation.`,
   },
   {
-    slug: 'proof-of-loss-insurance-claim',
-    title: 'Proof of Loss: The Claim Form That Can Decide What Gets Paid',
+    slug: 'small-business-business-interruption-waiting-period',
+    title: 'Business Interruption Waiting Periods: The Cash Gap After a Loss',
     category: 'insurance',
-    summary: 'What a proof-of-loss statement is, what evidence to attach, mistakes to avoid, and how to respond when the deadline feels too short.',
+    summary: 'How waiting periods, indemnity periods, extra expenses, and realistic recovery timelines shape a business interruption claim.',
     minutes: 10,
-    updated: '2026-12-12',
-    body: `A proof-of-loss statement is a formal document in which you describe the event, the damaged property, the amount claimed, and the information supporting your request. Some policies require it within a specific time. It is more than an informal email, so complete it carefully and keep a copy.
+    updated: '2026-12-15',
+    body: `Business interruption coverage is designed to address some financial effects of an insured interruption, not to guarantee the business would have earned its best possible result. The details that matter most are often the waiting period, indemnity period, measurement method, and proof of projected income.
 
-Not every claim uses a document with this exact name. The process may be called a claim form, inventory, statement of loss, or schedule of damage. The policy and claims handler will tell you what is required.
+A waiting period is the initial time during which the benefit may not apply or may apply only after a stated delay. It can be expressed in hours or days. A business with little cash reserve may be more exposed to a short waiting period than a larger business with flexible working capital.
 
-## What the statement usually includes
+## Map the recovery timeline
 
-Expect to provide the policy number, date and cause of loss, location, ownership details, description of damaged or missing items, estimated value, and any other insurance that may respond. You may need to sign a declaration that the information is accurate.
+Write a realistic timeline from the event to reopening: emergency response, inspection, approval, ordering, delivery, repair, testing, staffing, and customer return. Compare that timeline with the policy's maximum indemnity period. A limit that looks large can be inadequate if recovery takes longer than the chosen period.
 
-Separate facts from estimates. If you do not know the exact replacement cost, label it as an estimate and explain how you calculated it. Guessing a high amount or using a number with no evidence can damage credibility and delay the claim.
+Ask whether the policy covers extra expense, temporary premises, outsourced production, payroll, utilities, professional fees, supplier or customer interruption, and prevention of access. These are not interchangeable. Each may have its own trigger or sub-limit.
 
-## Build an evidence folder
+## Build records before the claim
 
-For each item, record what it is, when and where it was purchased, original cost if known, current replacement price, age, condition, and the evidence available. Attach receipts, bank records, photos, serial numbers, manuals, valuations, repair quotes, or inventory records.
+Keep monthly revenue, gross-profit calculations, payroll, fixed costs, seasonal patterns, backlog, cancelled orders, inventory, and supplier records. Separate trading results from one-off events. Back up accounting data away from the business location.
 
-For structural damage, add contractor estimates, engineer reports, photographs before and after, and proof of temporary repairs. For theft, include a police reference and evidence of ownership. For business property, keep accounting records separate from personal contents.
+After an incident, record the counterfactual carefully: what would likely have happened without the loss, what sales were actually lost, and what costs were saved or added. Do not inflate a forecast because the policy exists. A transparent model is easier to defend.
 
-A video walkthrough made before a loss can be especially helpful for ordinary household items. Without it, people often forget clothing, kitchenware, tools, and small electronics.
+## Test the policy at renewal
 
-## Common mistakes
+Ask the broker to demonstrate a slow repair, a peak-season interruption, and a supplier delay. Check whether the waiting period begins at physical damage, closure, or another trigger. Review the limit after a major growth period or new contract.
 
-- Signing a blank form or allowing someone else to fill in unknown amounts.
-- Listing a retail price without accounting for the policy's valuation method.
-- Including items owned by someone else without explaining the relationship.
-- Forgetting to list temporary accommodation, storage, or emergency repair expenses.
-- Throwing away damaged items before inspection when it was not necessary.
-- Missing a deadline without requesting an extension in writing.
+Business interruption cover works best when it is connected to a continuity plan, a cash reserve, and clean records. Insurance can fund part of a recovery; it cannot replace a missing operating plan.
 
-A proof of loss is not the moment to hide previous damage, exaggerate a loss, or copy another person's inventory. Insurers may investigate inconsistencies, and a dishonest claim can create consequences beyond one item.
+## Identify the first cash crisis
 
-## If you need more time
+Make a weekly cash forecast for the first eight weeks after an interruption. Show receipts, payroll, rent, loan payments, supplier deposits, emergency purchases, and expected insurance payments separately. This reveals whether the main risk is lost profit, a delayed claim payment, a waiting period, or a cost the policy does not insure.
 
-Contact the insurer before the deadline and explain what is missing. Ask for an extension and save the written confirmation. A disaster may make documents difficult to obtain, but silence creates a bigger problem than an honest request for more time.
+Choose one continuity action for each major dependency: alternate premises, a second supplier, cloud accounting, remote access, or a customer communication plan. Record the extra cost and the approval needed. A policy review is stronger when it is connected to an action the business could actually take.
 
-Ask whether the insurer wants a preliminary statement now and supporting documents later. Do not assume that submitting a partial form automatically protects your rights.
+## Run a shortfall example
 
-## Review before signing
+Suppose a repair takes four months, the policy has a 72-hour waiting period, and the maximum indemnity period is six months. If the business normally generates 90,000 of monthly gross profit, the headline limit alone does not show the real protection. You still need to model saved expenses, extra expense, seasonal demand, payroll decisions, and the time required to rebuild customer relationships. This is an illustration, not a claim valuation formula.
 
-Read every declaration, release, and statement. Check names, dates, amounts, and whether the form says the list is complete. Keep the submitted version and proof of delivery. If the loss is large or the wording is disputed, consider independent legal or claims advice before signing a final settlement.
+Create three forecasts: a fast reopening, a delayed reopening, and a reopening with reduced capacity. For each, list expected revenue, saved costs, added costs, payroll, supplier disruption, and cash at the end of each month. Compare the slow case with the policy period and ask what action would be needed if the limit were nearly exhausted.
 
-A well-organised proof of loss does not guarantee payment, but it gives the insurer a clear, traceable basis to assess the claim. Accuracy, evidence, and timely communication are more valuable than a rushed estimate.
-
-## Separate covered damage from old condition
-
-Use photographs and notes to distinguish what happened in the event from pre-existing wear. If a roof was already deteriorated, for example, a storm may have caused new water entry while the policy excludes the cost of replacing worn materials. Describe both facts honestly and let the adjuster apply the wording.
-
-Keep a running claim ledger with every expense, payment, temporary repair, and reimbursement. Mark whether each amount is a final invoice, estimate, deposit, or refundable tax. This prevents the same cost appearing twice and helps you identify what remains unpaid.
-
-If the insurer's estimate is lower, request the line-by-line calculation and the policy clause used. Respond with one organised bundle of evidence rather than sending repeated emotional messages. A clear disagreement is easier to review than a long thread with no item numbers.`,
+At renewal, give the broker current revenue and gross-profit information rather than simply renewing last year's figure. Record the assumptions behind the limit so a future change in seasonality or business model triggers a review.`,
   },
   {
-    slug: 'insurance-loss-runs-explained',
-    title: 'Loss Runs: The Insurance Record Businesses Forget to Check',
+    slug: 'certificate-of-insurance-holder-vs-additional-insured',
+    title: 'Certificate Holder vs Additional Insured: Two Insurance Terms That Are Not the Same',
     category: 'insurance',
-    summary: 'What a loss-run report contains, why old claims affect commercial quotes, and how to correct inaccurate records before renewal.',
+    summary: 'Why a certificate of insurance may prove cover without granting rights, and what a contract party should verify before work begins.',
+    minutes: 8,
+    updated: '2026-12-15',
+    body: `A certificate of insurance is usually evidence that a policy exists at a stated date. It is not automatically the policy itself, and listing a person or company as the certificate holder does not necessarily grant that party coverage rights.
+
+An additional insured is a different concept. An endorsement may extend some protection to another person or organisation, subject to the policy wording, the relationship between the parties, the work being performed, and the limits. The endorsement—not the certificate label—controls.
+
+## Read the contract and endorsement together
+
+A construction, lease, vendor, or services contract may require specific limits, an additional insured status, primary and non-contributory wording, waiver of subrogation, or notice provisions. Each request has a different effect. Ask which requirements are actually necessary and whether the policy can provide them.
+
+Do not accept a certificate that says “for information only” as proof that every contractual requirement is met. Request the relevant endorsement or written confirmation from the insurer or authorised broker, while protecting confidential policy information.
+
+## Distinguish evidence from a promise
+
+Use three labels in the verification file: shown on the certificate, confirmed by endorsement, and still unverified. A visible liability limit is not proof of additional-insured status, completed operations, waiver of subrogation, or primary wording. If a contract requires one of those items, the blank should stop work approval until the responsible party confirms it.
+
+Check that the legal entity name in the contract matches the endorsement. A parent company, trading name, site owner, and project manager may not be interchangeable. Save the document received, the verification date, and the person who confirmed it.
+
+## Check the dates and scope
+
+Verify the legal names, project or location, policy period, limits, deductible, completed operations, and the activity being performed. Cover for work in progress may not be identical to cover after completion. A policy can be active while a particular activity is excluded.
+
+If a subcontractor sends a certificate, confirm it directly through a reliable contact before allowing high-risk work. Keep the version received and the date it was checked. Repeat the check at renewal and before a major contract extension.
+
+The practical rule is simple: a certificate can show that someone presented evidence of insurance; it does not rewrite the policy or the contract. When a claim depends on a third party's status, verify the endorsement and the exact scope before the loss occurs.
+
+## Use a contract-to-policy matrix
+
+Make one row for every requirement: general liability limit, completed operations, additional insured status, waiver of subrogation, primary wording, territory, and notice. In the next columns record the contract clause, certificate evidence, endorsement number, policy period, and person who verified it. A blank cell is a follow-up item, not an assumption that the certificate is enough.
+
+For example, a certificate may show a 2,000,000 limit while the contract requires completed-operations additional-insured status for two years after work ends. The limit is visible, but the duration and endorsement are separate questions. Ask for confirmation of both.
+
+Do not collect more policy information than the project needs. Store certificates securely, restrict access, and set a renewal reminder. Verification protects the project; it should not become an uncontrolled archive of sensitive documents.`,
+  },
+  {
+    slug: 'auto-total-loss-gap-coverage',
+    title: 'When a Car Is Written Off: Loan Balance, Settlement, and Gap Cover',
+    category: 'insurance',
+    summary: 'What to compare after a total loss, including vehicle value, finance balance, taxes, deductible, replacement timing, and optional gap protection.',
     minutes: 9,
-    updated: '2026-12-12',
-    body: `A loss-run report is a summary of claims connected to an insurance policy or business. Commercial insurers and brokers often use it when pricing liability, property, workers compensation, professional indemnity, or other business cover. It is similar to a claims history, but the format and details vary by market.
+    updated: '2026-12-15',
+    body: `A vehicle can be declared a total loss when repairing it is uneconomic, unsafe, or prohibited under the relevant rules. The settlement is usually based on the policy's valuation method and the vehicle's market evidence, not automatically on the amount still owed to a lender.
 
-Small businesses may focus on revenue and equipment when renewing insurance and forget to check the claim record used by the underwriter. An inaccurate or incomplete report can lead to a higher quote, a coverage restriction, or a long explanation process.
+This can create a gap. A new vehicle may depreciate quickly while a finance agreement is repaid more slowly. If the insurer's settlement is less than the loan balance, the owner may still owe the difference, depending on the contract and any optional protection.
 
-## What a loss run may show
+## Separate the numbers
 
-A report can include the policy period, claim number, date of loss, type of incident, description, paid amount, reserves, expenses, and whether the claim is open or closed. Some reports show a total incurred amount, which may include money reserved for future payments rather than money already paid.
+Write down the insurer's valuation, deductible, taxes or fees included, salvage treatment, finance balance, early repayment charges, and replacement budget. Ask whether comparable vehicles are similar in mileage, trim, condition, location, and options. A generic listing is not a complete valuation challenge.
 
-Read the labels carefully. A large reserve does not necessarily mean the final claim will cost that much. A closed claim may still be relevant to underwriting history depending on the insurer's rules.
+Check whether the policy pays market value, agreed value, replacement vehicle cost, or a stated amount. Gap cover may pay some difference between an insurance settlement and a finance balance, but terms vary and it may exclude arrears, rolled-in negative equity, late fees, or a deductible.
 
-## Why it affects the quote
+## Challenge a weak valuation calmly
 
-Underwriters use prior losses to identify patterns. Repeated water damage, customer injuries, theft, professional complaints, or vehicle incidents may suggest a risk-control issue. One unusual claim may be less important than several similar claims, but each insurer may interpret the history differently.
+Request the valuation report and the comparable vehicles used. Provide service records, upgrades, photographs, and better comparables. Keep the discussion focused on the vehicle's pre-loss condition and the contract's valuation method. Do not sign a final release until you understand its effect.
 
-A business can often improve the conversation by explaining what changed after the loss: a new inspection routine, safer storage, staff training, contract change, alarm, backup system, or revised process. Evidence of improvement is stronger than a general promise to be more careful.
+If the car is financed, notify the lender and ask how payments continue during the valuation process. Arrange temporary transport only after checking policy limits and approval rules. Keep receipts and correspondence together.
 
-## How to request and review it
+The best protection is reviewed before purchase: a realistic down payment, a shorter or less aggressive finance term, an affordable vehicle, and optional gap cover whose exclusions you understand. Gap cover is not a substitute for checking the main policy.
 
-Ask the current insurer, broker, or authorised administrator for the report early, often several weeks before renewal. Check that the business name, policy periods, claim dates, descriptions, paid amounts, reserves, and status are correct.
+## Decide whether a valuation challenge is worthwhile
 
-Look for duplicate claims, claims belonging to another entity, old open claims that were actually closed, incorrect responsibility, and amounts that do not match your own records. If a claim was withdrawn or no payment was made, ask whether the report shows that accurately.
+Estimate the disputed amount and compare it with the evidence and deadline involved. If the report contains a wrong trim, mileage, condition, or location, a focused correction may be worthwhile. If the difference comes from depreciation the contract clearly permits, changing the vehicle or finance arrangement may be more useful than collecting unrelated listings.
 
-## Correcting errors
+Keep the lender, insurer, and lessor on the same timeline. Ask who holds the vehicle, who can authorise salvage, when payments remain due, and whether signing a release ends further review. Never assume a gap product will pay until its claim administrator confirms the covered balance.
 
-Send a clear written request to the party that supplied the report. Attach claim letters, settlement statements, payment records, or correspondence that proves the correction. Ask for an updated report and keep the original for comparison.
+## Work a settlement example
 
-If the renewal is urgent, tell the broker that the report is disputed and provide your evidence to the underwriter. Do not alter or omit a claim simply because it looks inconvenient. An unexplained inconsistency can be worse than the original claim.
+Suppose the insurer values the car at 23,500, the deductible is 1,000, and the lender's settlement figure is 26,800. The remaining difference is not automatically covered by a gap product. Check whether the stated settlement is before or after the deductible, whether taxes are included, and whether the finance figure includes arrears, rolled-in negative equity, or early repayment charges. Each contract may treat these items differently.
 
-## Use the record to reduce risk
+When challenging the valuation, submit a short evidence pack: the insurer's report, three genuinely comparable listings, service history, options, photographs, and a clear explanation of each adjustment. Do not send a long collection of unrelated advertisements. Ask for the response and any revised valuation in writing.
 
-Group past claims by cause. If several came from a single process, create a short prevention plan with an owner and deadline. For example, a business could introduce photo records at handover, quarterly equipment inspections, written client approvals, or a second review of high-value work.
+If the vehicle is leased rather than financed, the early termination calculation may be different. Notify the lender or lessor promptly, continue required payments until the settlement is confirmed, and get independent help if a release or deficiency dispute is unclear.`,
+  },
+  {
+    slug: 'deductible-per-occurrence-vs-aggregate',
+    title: 'Per-Occurrence vs Aggregate Deductibles: The Claim Cost Hidden in the Limit',
+    category: 'insurance',
+    summary: 'How deductible wording can change the amount a business or household pays when several related losses occur in one policy period.',
+    minutes: 8,
+    updated: '2026-12-15',
+    body: `A deductible is the part of a covered loss the insured retains, but the way it applies can be as important as the amount. A per-occurrence deductible may apply to each separate event. An aggregate deductible may apply once, or up to a stated total, across a policy period. A policy can also use different rules for different coverage sections.
 
-Ask the insurer whether a higher deductible, a narrower activity description, or a risk-control endorsement changes the price. Make sure any condition is practical and followed consistently.
+The word “occurrence” may have a defined meaning. Several claims can arise from one event, while one continuing problem can produce an argument about whether there was one occurrence or many. Do not assume the everyday meaning controls.
 
-Loss runs are not just a pricing document. They are a record of how the business has behaved under risk. Review them before renewal, correct factual errors, and use patterns to improve both safety and insurability.
+## Use scenarios instead of labels
 
-## Turn claim history into an underwriting story
+Ask the insurer to illustrate a storm damaging three buildings, a product issue creating ten customer claims, and repeated water damage from one unresolved source. For each scenario, record the number of deductibles, the limit used, defence costs, and whether the claims are treated as related.
 
-Prepare a one-page summary for renewal: what happened, the root cause, the amount paid, what changed afterward, and what evidence supports the improvement. For a water loss, that might include a plumbing inspection, leak sensors, a shut-off procedure, and dated maintenance records. For a professional complaint, it might include a contract review, clearer scope approvals, and a second-person quality check.
+Check whether the deductible is a flat amount, percentage, waiting period, or a percentage subject to a minimum. Catastrophe deductibles can operate differently from ordinary property deductibles and may be calculated against the building value rather than the loss amount.
 
-Do not describe a control as completed if it is only planned. Underwriters may ask for invoices, training records, inspection reports, or photographs. A modest control that is consistently documented is more credible than a large promise that nobody owns.
+## Match the wording to cash reserves
 
-## Keep entity names consistent
+A high deductible can reduce premium but create a cash requirement exactly when operations are disrupted. For a business, model the deductible alongside payroll, supplier payments, and any waiting period. For a household, keep the deductible in a dedicated reserve rather than counting the same savings as an emergency fund and a planned investment.
 
-A business that changed from sole trader to limited company, opened a subsidiary, or acquired another operation may have claims spread across different legal names. Tell the broker which entity owned the policy and which entity faces the current exposure. Incorrect entity information can create a coverage question even when the event itself is genuine.`,
+At renewal, request the schedule, deductible endorsements, and any aggregate language. Have the broker explain how the amount would be calculated using your actual limits. A one-page worked example is more useful than a general statement that the deductible is “standard.”
+
+## Model the worst ordinary year
+
+Use the actual limit and deductible to test three events: one large loss, several smaller losses, and one continuing problem. Add the waiting period, excluded maintenance, and cash needed to keep operating. If the aggregate is exhausted after several claims, ask what protection remains for the rest of the policy period.
+
+Record whether defence costs, adjustment expenses, or sub-limits change the calculation. When the wording uses “related,” “same occurrence,” or “series,” ask the broker to state the assumed grouping in the example. Keep that explanation with the schedule and revisit it when the exposure changes.
+
+## Compare three claim patterns
+
+For a storm affecting three buildings on one date, ask whether the policy treats it as one occurrence or applies a deductible to each building. For ten product claims linked to one defect, ask whether related claims are grouped and whether defence costs erode the limit. For repeated leaks from one unresolved source, ask whether the policy sees one continuing occurrence, multiple occurrences, or a maintenance issue.
+
+Write the answer beside the relevant clause, not only in an email subject line. Also record what happens when one claim crosses two coverage sections with different deductibles. A broker's example should identify the loss amount, limit, deductible, and resulting payment, while noting any assumptions.
+
+If the deductible is percentage-based, calculate it from the stated base—building value, insured value, or loss amount—because those bases can produce very different cash requirements. Keep a reserve for the highest realistic deductible and reassess it after a property valuation or limit change.`,
   },
 ];
