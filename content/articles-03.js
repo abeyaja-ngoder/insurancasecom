@@ -1,276 +1,199 @@
 export default [
   {
-    slug: 'what-reinsurance-means',
-    title: 'What Reinsurance Means and Why It Can Affect Your Claim',
+    slug: 'travel-medical-assistance-not-insurance',
+    title: 'Travel Assistance Is Not the Same as Travel Medical Insurance',
     category: 'insurance',
-    summary: 'A plain-English explanation of reinsurance, capacity, catastrophe risk, and why a second insurer usually does not replace your claims contact.',
+    summary: 'A clear distinction between emergency coordination services and insurance benefits before you rely on a travel product abroad.',
+    minutes: 8,
+    updated: '2026-12-15',
+    body: `Travel products often combine insurance, assistance, cancellation benefits, and telephone support. Those features can sound similar but they do different jobs. Assistance may help locate a clinic, arrange translation, or coordinate transport. Insurance may reimburse an eligible expense under a contract with limits, exclusions, and a claim process.
+
+Before a trip, identify which document describes the actual benefit. A membership card, booking-site promise, assistance number, and full policy may not provide the same protection.
+
+## Check the medical section first
+
+Look for emergency treatment limits, evacuation, repatriation, pre-existing-condition rules, adventure or work exclusions, alcohol-related exclusions, provider networks, authorisation requirements, and the definition of a medical emergency. A policy that pays treatment may not pay routine care or a planned procedure.
+
+Ask whether the insurer must approve a hospital admission, flight, ambulance, or evacuation before the service is used. In a genuine emergency, follow local medical advice first, then contact the assistance number as soon as reasonably possible.
+
+## Keep a travel evidence pack
+
+Store the policy, emergency number, destination restrictions, prescriptions, medical history summary, card details, booking receipts, and copies of passports securely. Give a trusted person the policy location. Keep receipts and medical reports, but share sensitive information only through verified channels.
+
+Do not assume a government health arrangement, airline protection, credit-card benefit, or tour operator package covers the same risks. Ask what pays first and whether another provider must be notified.
+
+A useful pre-trip test is to describe one hospital admission, one missed connection, and one early return. Write which product responds, who must be called, what proof is needed, and the maximum benefit. If the answer is unclear, clarification before departure is far easier than a dispute abroad.
+
+## Make a benefit map
+
+Create columns for event, assistance service, insurance benefit, approval required, payment route, limit, and exclusion. A 15,000 evacuation may involve coordination by an assistance centre while the insurance contract decides whether the expense is reimbursable. A clinic referral may be helpful without being a promise that every treatment bill is covered.
+
+Ask specifically how a pre-existing condition is defined, whether stability for a stated period matters, and whether medication changes must be reported. Also check who is allowed to authorise an evacuation and whether a family member can receive updates. Save the answers with the policy version and destination dates.
+
+If the product is attached to a credit card or booking, confirm that the traveller, trip length, fare, and payment method satisfy the eligibility rules. “Included” often describes access to a benefit, not unlimited insurance.
+
+## Test the product at the point of payment
+
+For each likely event, identify who pays the provider first: the traveller, assistance centre, insurer, hospital, airline, or card provider. Then record whether reimbursement requires pre-authorisation, itemised invoices, medical reports, or a local claim form. A benefit can be real but still create a cash requirement the traveller must be able to meet.
+
+Check the destination, trip length, occupation, activities, and return date against the eligibility rules. If the product is attached to a card or booking, save proof that the required fare or payment method was used.`,
+  },
+  {
+    slug: 'pet-insurance-reimbursement-models',
+    title: 'Pet Insurance Reimbursement Models: Compare the Bill You Will Actually Pay',
+    category: 'insurance',
+    summary: 'How annual deductibles, per-condition deductibles, reimbursement percentages, waiting periods, and benefit caps affect pet-care cash flow.',
+    minutes: 8,
+    updated: '2026-12-15',
+    body: `Pet insurance is often compared using a monthly premium, but the claim experience depends on the reimbursement model. Some plans reimburse after the owner pays the vet. They may apply an annual deductible, a deductible for each condition, a reimbursement percentage, and an annual or lifetime benefit limit.
+
+The cheapest premium can have a large cash requirement during an emergency. Compare the contract mechanics before comparing the headline price.
+
+## Work an example
+
+Suppose an eligible bill is 2,000, the deductible is 300, and the reimbursement rate is 80 percent. The result depends on whether the percentage applies after the deductible and whether the policy pays eligible costs only. A 300 deductible and a 20 percent share would not mean the owner simply pays 20 percent of the full invoice.
+
+Ask for a written calculation using the policy's own order of operations. Check exam fees, diagnostics, medication, specialist care, hereditary conditions, dental treatment, routine care, and bilateral conditions. Waiting periods can matter when a symptom appears soon after purchase.
+
+## Review exclusions and history rules
+
+A pre-existing-condition definition may include symptoms before diagnosis. One insurer may treat a cured condition differently from a chronic or recurring one. Ask how a condition is assessed, what veterinary records are required, and whether switching plans can restart waiting periods or exclusions.
+
+Keep invoices, clinical notes, test results, and prior records. Ask the clinic to itemise treatment so the insurer can separate eligible and ineligible charges. Do not delay urgent care while trying to predict reimbursement.
+
+The right comparison is not “Which plan pays the most?” It is “Which exclusions, cash timing, deductible, and limit could my household realistically handle?”
+
+## Work a reimbursement example
+
+Assume an eligible invoice is 2,000, the deductible is 300, and the plan reimburses 80 percent of the eligible amount after the deductible. Under that order, the illustrative reimbursement is 1,360 and the owner pays 640. If the policy applies the percentage before the deductible, uses a per-condition deductible, or excludes part of the invoice, the result changes. Ask for the insurer's calculation method rather than relying on a headline percentage.
+
+Compare policies using the same hypothetical: an emergency visit, diagnostic imaging, medication, and a specialist follow-up. Record the cash needed on the day of treatment, the claim submission route, the waiting period, and the maximum payable amount. A plan that reimburses generously later may still require a reserve today.
+
+Before changing insurers, request the pet's clinical history and ask how the new provider will treat prior symptoms. A lower premium can be a poor trade if a recurring condition becomes excluded or a new waiting period starts.
+
+## Compare cash timing, not only reimbursement
+
+Build a two-column comparison for a likely emergency: cash needed on the treatment day and money that may return after claim review. Include the deductible, excluded items, co-payment, payment deadline, and annual cap. A policy that looks generous on paper may still be unsuitable if the household cannot bridge the first invoice.
+
+Ask how renewals treat chronic conditions, whether premiums can change by age or claim history, and how a lifetime cap is tracked. Save the policy schedule and claim calculation because a new invoice may be assessed under a different benefit year.`,
+  },
+  {
+    slug: 'umbrella-insurance-underlying-limits',
+    title: 'Umbrella Insurance: Why the Underlying Limits Matter First',
+    category: 'insurance',
+    summary: 'What excess liability cover usually sits above, why required underlying limits matter, and how a gap can appear at renewal.',
     minutes: 9,
-    updated: '2026-12-12',
-    body: `Reinsurance is insurance purchased by an insurance company. The primary insurer transfers part of its risk to a reinsurer so it can handle large losses, many losses at once, or risks that would otherwise be too concentrated.
+    updated: '2026-12-15',
+    body: `Umbrella or excess liability insurance is designed to provide additional liability capacity above one or more primary policies. It does not necessarily replace the primary policy, cover every type of loss, or repair a missing underlying limit. Its value depends on the layers beneath it and the exclusions between them.
 
-Most customers never speak to the reinsurer. Your contract is normally with the primary insurer, which remains responsible for assessing and paying covered claims under its policy. Understanding reinsurance is still useful because it explains how insurers manage catastrophe exposure and why capacity can change in certain markets.
+A policy may require minimum underlying limits for home, auto, employer liability, or business liability. If a primary policy is reduced below that requirement, the umbrella may not respond as expected, or the insured may have to fund the missing layer.
 
-## Why insurers buy reinsurance
+## Make a layer diagram
 
-A single wildfire, hurricane, flood, cyber event, or industrial accident can create thousands of claims at once. Reinsurance helps spread that loss across a wider financial system. It can also let a smaller insurer offer cover for a large building, unusual business, or high liability limit.
+Write each primary policy, its liability limit, deductible or self-insured retention, territory, and major exclusions. Add the umbrella above it and note whether it follows the underlying wording, adds its own exclusions, or requires specific policies to be maintained.
 
-Some reinsurance protects against one very large claim. Other arrangements protect against an accumulation of many claims in one event or policy period. The contract between the insurer and reinsurer is separate from your policy.
+Ask whether defence costs reduce the limit, whether personal injury and property damage are treated differently, and whether incidents involving rental property, boats, businesses, volunteers, or a household employee are included. A high limit does not make an excluded activity covered.
 
-## Does reinsurance change your rights?
+## Watch the renewal gap
 
-Usually, no. The primary policy's terms, exclusions, limits, and claims process still apply. A reinsurer may provide technical support or review a large claim behind the scenes, but the primary insurer should tell you how to submit documents and who is handling the file.
+At each renewal, compare the underlying limits and named insureds with the umbrella schedule. A new driver, rental home, side business, dog, board position, or second vehicle can change the risk. Notify providers consistently and keep the confirmation that the umbrella accepted the updated exposure.
 
-Do not accept a message saying that a reinsurer must pay you directly without verifying it. Fraudsters can use complicated insurance language to make a fake payment request sound legitimate.
+If a primary insurer denies a claim, the umbrella's response may depend on the wording and whether the underlying limit is exhausted, not merely on the existence of a dispute. Report incidents promptly to every potentially involved insurer.
 
-## Why capacity can tighten
+Umbrella cover is a layer-management problem. The practical review is a diagram, a list of exclusions, and a written check that every lower layer still satisfies the upper policy's conditions.
 
-After a major catastrophe or repeated losses, reinsurance can become more expensive or less available. Primary insurers may respond by raising premiums, reducing limits, adding deductibles, restricting new business, or changing which risks they will accept.
+## Work a liability-layer example
 
-This does not mean every price increase is justified. It means the cost of transferring risk can change across the market. Compare the wording and ask the insurer what changed rather than assuming your personal behaviour caused the entire increase.
+Suppose a covered claim is valued at 700,000, the home liability limit is 500,000, and the umbrella requires that underlying limit to remain in place. The primary policy may respond first and the umbrella may consider the remaining layer, subject to its own wording, exclusions, defence-cost rules, and exhaustion requirements. If the primary limit was reduced to 300,000 at renewal, the insured may have to fund the missing 200,000 even though the umbrella still shows a 1,000,000 headline limit.
 
-## Facultative and treaty ideas
+Ask whether the umbrella is excess over all relevant policies or only named underlying policies. Confirm how self-insured retentions work, whether the umbrella follows the same territory, and what happens when the primary insurer disputes coverage. Report the incident to every potentially involved insurer; waiting for a primary decision can create a notice problem.
 
-Reinsurance can be arranged for a specific large risk, sometimes called facultative reinsurance, or for a group of policies under a broader treaty. Customers do not need to memorise these terms, but they explain why a specialist property or unusual liability risk may require extra review before a quote is final.
+Recheck the diagram after acquiring a rental property, boat, business interest, board role, or household employee. These exposures can change the required lower limits and the list of excluded activities.
 
-A quote marked subject to reinsurance or approval may not be binding yet. Ask when cover actually starts and what confirmation you will receive.
+## Stress-test the missing layer
 
-## Questions worth asking
+Write a claim amount above the primary limit and another below it. Then reduce one underlying policy to simulate a renewal change. Record who pays first, where the retention sits, whether defence costs erode a limit, and whether the umbrella requires exhaustion or only a covered loss. This makes a gap visible before a serious claim.
 
-- Who is my contracting insurer and claims contact?
-- Is this quote final or subject to further underwriting approval?
-- Are any limits, deductibles, or exclusions different from the initial quote?
-- What document confirms the start of cover?
-- Who should I contact if a third party asks me to pay a reinsurer directly?
-
-Reinsurance is the invisible layer behind many policies. It helps insurers absorb large events, but it does not remove the need to read your own contract. Keep communications with the primary insurer, verify unusual payment instructions, and ask for clear confirmation when coverage is subject to approval.
-
-## Capacity is not the same as coverage
-
-An insurer may have capacity to quote a risk but still impose a deductible or catastrophe limit that makes the protection incomplete. Ask whether the limit is shared across one event, whether a percentage deductible applies, and whether the insurer is relying on a risk survey or specialist approval.
-
-For a large commercial or property purchase, request confirmation before signing a contract that makes you responsible for insurance. The time to discover that a market will not provide the requested limit is before completion, not after a catastrophe. Keep the final binder and any subjectivities, because a quote marked “subject to” may not be final cover.`,
+Ask for written confirmation after every material exposure change. A new rental property, boat, business role, or household employee can require a different underlying policy even when the umbrella limit stays unchanged.`,
   },
   {
-    slug: 'insurance-binder-vs-policy',
-    title: 'Insurance Binder vs Policy: When Are You Actually Covered?',
+    slug: 'renters-insurance-landlord-policy',
+    title: 'Renters Insurance and the Landlord Policy: Who Covers What?',
     category: 'insurance',
-    summary: 'How a binder, cover note, certificate, and full policy differ, what to verify before a deadline, and why payment alone may not prove cover.',
-    minutes: 9,
-    updated: '2026-12-12',
-    body: `A binder, cover note, certificate, and full policy are related documents, but they are not always interchangeable. People often believe they are insured because they received a quote or paid an invoice. The safer approach is to identify the document that confirms coverage, its effective time, and the conditions attached.
+    summary: 'A plain-English separation of the building, belongings, liability, temporary housing, and maintenance responsibilities that are easy to confuse in a rental.',
+    minutes: 8,
+    updated: '2026-12-15',
+    body: `A landlord's property policy usually protects the building owner's interest. It does not automatically protect a tenant's furniture, clothing, electronics, liability, or additional living expenses. A renter may need a separate policy even when the lease requires it.
 
-Terminology differs by country and product. Ask the insurer or broker to explain which document is temporary evidence and which document contains the complete contract.
+Start with four separate questions: who owns the damaged item, who is legally responsible for the cause, where can the tenant live during repairs, and which contract pays first? The answer can differ for a burst pipe, a stolen laptop, smoke damage, and a visitor's injury.
 
-## What a binder usually does
+## Read the lease and both policies
 
-A binder is often a temporary confirmation that an insurer has agreed to provide cover, subject to the terms stated in the binder and the full policy. It may be issued while the formal policy documents are being prepared. It can show the insured, risk, limits, deductible, effective date, and insurer.
+The lease may assign maintenance duties, require notice, or require proof of liability insurance. It cannot always change what an insurer covers, but it can create obligations between tenant and landlord. Record the property condition at move-in and report maintenance issues promptly.
 
-A binder may expire after a short period or be replaced by the final policy. If the final wording contains an error or a different endorsement, contact the insurer immediately rather than assuming the binder controls forever.
+Check whether renter cover uses replacement cost or actual cash value, whether electronics and bicycles have category limits, and whether a home-based business or roommate is included. Ask about liability for accidental damage to the rented premises, because wording differs widely.
 
-## What a certificate shows
+## Prepare for a shared loss
 
-A certificate of insurance is usually evidence that a policy exists. It may be requested by a landlord, lender, client, venue, or contractor. A certificate is not normally the full contract and may not list every exclusion or condition.
+If water from a neighbouring unit damages your belongings, photograph the source and notify the landlord, building manager, and insurer without admitting legal responsibility. Keep receipts for emergency clothing, storage, and temporary accommodation, but obtain approval before making a long commitment.
 
-Do not rely on a certificate that someone else sends you without verifying it with the insurer. Certificates can be outdated, incomplete, or altered. If you are a client hiring a contractor, ask whether the certificate includes the specific liability and dates you require.
+If a landlord's contractor or appliance causes damage, preserve evidence and correspondence. Do not assume that another party's policy will pay quickly or that your own policy can be ignored. Your insurer may investigate and pursue recovery later.
 
-## The details to verify
+A move-in inventory, current policy schedule, maintenance report, and emergency contact list turn a confusing rental incident into separate questions that can be answered.
 
-- Exact legal name of the insured person or company.
-- Insured address, vehicle, location, or project description.
-- Effective date and time, including the time zone when relevant.
-- Expiry date and any cancellation or renewal condition.
-- Liability and property limits.
-- Deductibles and special endorsements.
-- Exclusions for the activity you need to insure.
-- Whether the policy is subject to payment, inspection, or underwriting approval.
+## Build a four-column loss map
 
-A payment receipt proves money changed hands; it does not always prove the requested cover is active. The policy may require cleared payment, signed forms, an inspection, or a condition to be met before the risk is accepted.
+For every damaged item, record the item owner, physical location, suspected cause, and first notification. A burst pipe may involve the landlord's building, the tenant's contents, a liability question, and temporary accommodation. A stolen laptop may involve the tenant's contents coverage, a policy sub-limit, and a home-business exclusion. Keeping the columns separate prevents an assumption about one part from delaying the others.
 
-## Why start time matters
+If the landlord says the tenant is responsible, ask for the lease clause and the factual basis. If the tenant believes the building is unsafe, report the condition through the required channel and follow local health or tenancy rules. Do not admit liability just to make a claim move faster.
 
-An accident at 11:55 p.m. and an accident at 12:05 a.m. can fall under different policy periods. If a policy starts on a date without a time, ask the insurer how the effective moment is interpreted. Keep the confirmation in writing.
+After repairs, compare the move-in record with the invoices and photographs. Save the landlord's notices, your maintenance reports, and the insurer's decision. A clean timeline can help both an insurance investigation and a tenancy dispute without deciding the legal outcome in advance.
 
-Do not backdate cover after an event has already occurred. Asking for a policy to begin before the loss can create serious legal and coverage problems.
+## Triage the first 24 hours
 
-## If the documents conflict
+Record safety actions, the source of damage, the owner of each affected item, and every notification in time order. Photograph the condition before cleaning, except where urgent action is needed to prevent injury or further damage. Ask each party what information it needs and keep those requests separate.
 
-Contact the broker or insurer promptly and describe the exact conflict. Ask which document and version applies, and request a corrected document. Keep every version with the date received. Do not edit a PDF or rely on a verbal promise that is not reflected in the contract.
-
-For a large purchase, lease, loan, or commercial contract, review the insurance requirement before signing. A certificate that arrives after the contract deadline may not satisfy the other party's condition.
-
-A binder is useful temporary evidence, but the full policy explains the complete promise. Confirm the effective date, limits, conditions, and exclusions before assuming a risk is protected.
-
-## A document hierarchy to keep
-
-Save the quote, application, binder, endorsements, certificate, schedule, and full wording in date order. Mark which document was issued by the insurer and which was prepared by a broker or requested by a third party. If two documents conflict, do not choose the one with the better wording; ask the insurer to confirm the correction in writing.
-
-Before handing a certificate to a lender or client, check that it does not promise more than the policy provides. A certificate can evidence cover, but it generally cannot create cover that the underlying contract excludes. Ask the requesting party whether it needs a specific additional insured, loss payee, waiver, or notice provision and have the insurer issue the correct endorsement.`,
+If a landlord or insurer says the other party must pay, ask for the contract clause and continue notifying your own provider. A dispute about responsibility should not prevent mitigation, temporary accommodation, or preservation of evidence.`,
   },
   {
-    slug: 'coinsurance-clause-property-insurance',
-    title: 'The Coinsurance Clause: Why a Partially Insured Building Can Have a Smaller Claim Payment',
+    slug: 'claim-denial-appeal-evidence',
+    title: 'An Insurance Claim Was Denied: How to Build a Better Review File',
     category: 'insurance',
-    summary: 'How property coinsurance and underinsurance penalties work, with a simple formula and steps to keep your declared value realistic.',
+    summary: 'A practical, non-confrontational process for checking a denial letter, collecting evidence, meeting deadlines, and escalating a genuine dispute.',
     minutes: 10,
-    updated: '2026-12-12',
-    body: `A coinsurance clause in property insurance can reduce a claim payment when the insured value is too low compared with the property's required replacement value. It is often misunderstood because the word coinsurance also appears in health insurance, where it describes a percentage of a bill.
+    updated: '2026-12-15',
+    body: `A claim denial is a decision to examine, not proof that the matter is over and not proof that the insurer acted unlawfully. Start by preserving the denial letter, the policy version, claim notes, photographs, estimates, and every deadline. Do not rely on a phone explanation when the decision affects a large loss.
 
-In property insurance, the clause is designed to encourage the policyholder to insure close to the full replacement value. The exact formula and threshold vary, so read your policy carefully.
+## Translate the denial
 
-## The basic idea
+Identify the exact reason: excluded cause, no coverage, late notice, condition not met, insufficient evidence, limit exhausted, misrepresentation, or damage outside the policy period. Find the clause and the definitions it relies on. Check for exceptions, endorsements, and a different coverage section that may apply.
 
-A policy may require you to insure at least 80, 90, or 100 percent of the property's replacement value. If you insure below that threshold, the insurer may treat you as sharing part of the risk and reduce even a partial claim.
+Ask for any report, statement, expert opinion, or document that was material to the decision, subject to local rules. Create a timeline with dates, people, documents sent, responses, mitigation steps, and costs. A timeline often reveals that the dispute is about one missing fact rather than the whole claim.
 
-For example, imagine a building's replacement value is 1,000,000 and the policy requires 80 percent coinsurance. The required insurance amount is 800,000. If you bought only 600,000 of cover and suffered a 100,000 covered loss, a simplified calculation could be: 600,000 divided by 800,000, multiplied by 100,000, producing a 75,000 payment before the deductible.
+## Respond with evidence
 
-The real policy may use a different formula, valuation date, limit, or exception. The example shows why a claim can be reduced even when the loss is much smaller than the building limit.
+Write a focused review request. Quote the decision, explain the fact or clause you believe was misunderstood, attach labelled evidence, and ask for a written response. Separate known facts from assumptions. If new damage is discovered, report it rather than quietly adding it to an old estimate.
 
-## Why market value is the wrong number
+Meet the policy's appeal deadline and request an extension before it expires if necessary. Keep proof of delivery. Continue reasonable mitigation, but do not destroy evidence or sign a release without understanding its effect.
 
-Replacement value is usually the cost to rebuild with labour, materials, professional fees, demolition, debris removal, and code upgrades where covered. Market value includes land and local demand, so it is not a reliable replacement estimate.
+## Escalate carefully
 
-Construction costs can rise quickly. A value that was adequate several years ago may now be too low. Renovations, extensions, custom features, and specialist materials can also change the estimate.
+Use the insurer's internal complaint route first when appropriate, then the relevant ombudsman, regulator, mediation service, or legal adviser available in the jurisdiction. Some routes have eligibility and time limits. A professional can be especially important when coverage, limitation periods, liability, or a reservation of rights is involved.
 
-## How to reduce the risk of underinsurance
+The strongest appeal is specific: the policy clause, the disputed fact, the evidence, the requested correction, and the next deadline. Anger may be understandable, but a clean record is more useful.
 
-Ask a qualified surveyor, builder, quantity estimator, or insurer how the value should be calculated for your property type. Review the estimate after renovations, major inflation, a change in building regulations, or a large increase in local construction costs.
+## Turn the denial into an evidence table
 
-Check whether the policy includes automatic inflation protection or an agreed-value option. These features may have their own conditions and are not a substitute for reviewing the declared value.
+Use one row for each reason in the letter. In the next columns write the clause cited, the insurer's factual assumption, the evidence you have, the evidence still needed, and the question you want answered. If the denial says notice was late, the response should show when the event was discovered, when it was reported, what caused any delay, and what prejudice the insurer says resulted. If the issue is an exclusion, focus on the cause and the exception rather than repeating the full loss story.
 
-Keep records of upgrades, floor area, materials, fixtures, and professional estimates. If the insurer recommends a valuation, keep the recommendation and ask what assumptions were used.
+Send a short indexed bundle: cover letter, denial, relevant policy pages, timeline, photographs, invoices, reports, and correspondence. Keep the original files and a delivery record. Avoid sending speculative accusations or unrelated documents that hide the central point.
 
-## Questions to ask
+Calendar the policy deadline, internal complaint deadline, regulator or ombudsman deadline, and any legal limitation period separately. Escalation routes differ by location and may not pause a court deadline.
 
-- What value does the coinsurance percentage use?
-- Does it apply to the building, contents, business interruption, or all three?
-- Is the clause waived when the loss is below a stated amount?
-- Are professional fees, debris removal, and code upgrades inside the limit?
-- What happens if a partial loss becomes a total loss?
-- Is there an agreed-value or margin-clause option?
+## Check whether the denial is final
 
-Do not lower the declared value just to reduce the premium without understanding the penalty. A modest saving each year can create a large shortfall after a major repair.
+Some letters request more information, reserve a position, or deny one part of a claim rather than every part. Label the decision as partial, conditional, or final only after reading the wording. Ask whether undisputed amounts can be paid without releasing disputed rights and request the answer in writing.
 
-## Test the formula with your own numbers
-
-Write down the required percentage, the insurer's replacement-value figure, your chosen limit, the estimated loss, and the deductible. Then ask the insurer to calculate a small partial loss and a total loss. This reveals whether the clause applies to the whole building, only a section, or a separate item such as business income.
-
-Do not assume a total loss always eliminates the penalty. Some wordings settle a total loss up to the limit, while others apply valuation conditions or a margin clause. Ask for the relevant clause and note whether the value is updated automatically or only at renewal.
-
-If a valuation seems wrong, challenge the assumptions rather than simply increasing the limit. Floor area, construction type, demolition, professional fees, access, and code requirements can all change a rebuild estimate.`,
-  },
-  {
-    slug: 'reservation-of-rights-letter',
-    title: 'What a Reservation of Rights Letter Means After You File a Claim',
-    category: 'insurance',
-    summary: 'Why an insurer may investigate while reserving its position, what the letter should explain, and how to protect yourself during the review.',
-    minutes: 10,
-    updated: '2026-12-12',
-    body: `A reservation of rights letter is a notice that an insurer will investigate or defend a claim for now while preserving the ability to deny some or all coverage later. Receiving one can be alarming, but it does not automatically mean the claim is denied.
-
-The letter usually appears when the insurer needs to investigate facts, an exclusion may apply, or the policy wording is unclear. The insurer should identify the relevant issues and avoid leaving the policyholder guessing, although the quality of letters varies.
-
-## Why insurers send one
-
-Coverage questions can arise when the loss date is uncertain, the activity may be outside the policy, another insurer may be primary, the application information is disputed, or the damage could be wear and tear rather than a sudden event. An insurer may need evidence before making a final decision.
-
-The reservation protects the insurer from being treated as if it accepted coverage simply because it started investigating. It also tells you that the claim is not yet a straightforward admission of liability.
-
-## What to look for in the letter
-
-Check the claim number, policy period, alleged event, quoted policy clauses, exclusions, conditions, and the specific coverage position being reserved. Note any request for documents, recorded statement, examination, inspection, or cooperation.
-
-The letter should distinguish between facts still being investigated and coverage issues already identified. If it is vague, ask for clarification in writing. Keep the envelope or email date because deadlines may matter.
-
-## How to respond
-
-Continue to cooperate honestly with the investigation, but do not sign a release, admit facts you do not know, or agree to a settlement without understanding the coverage position. Send documents through a secure channel and keep copies.
-
-If the claim is large, involves a serious injury, a business interruption, a potential fraud allegation, or a coverage dispute, consider independent legal or licensed claims advice. The insurer's adjuster represents the insurer, even when they are helpful and professional.
-
-Ask whether the insurer will provide a defence under a reservation and whether you may choose separate counsel for a conflict. These rules differ by jurisdiction and policy.
-
-## What can happen next
-
-The insurer may accept the claim, deny it, accept part and deny part, request more information, or continue defending while the coverage issue is resolved. A reservation can be withdrawn if facts support coverage, but it can also lead to a formal denial.
-
-If the insurer denies coverage, ask for the decision and policy basis in writing. Use the complaint or internal review process and note any regulator or ombudsman deadline. Do not ignore a letter because the claim is still being investigated.
-
-## A practical file checklist
-
-- Policy schedule and full wording.
-- Reservation letter and all later correspondence.
-- Photos, reports, receipts, and witness details.
-- A timeline of the event and claim communications.
-- Names and dates of every conversation.
-- Your questions and the answers received.
-
-A reservation of rights is a warning to read carefully, not a final verdict. Stay factual, meet cooperation requirements, preserve your documents, and get independent advice when the financial consequences are serious.
-
-## Build a response timetable
-
-Within the first week, highlight every requested document and deadline. Within the next few days, ask the insurer to identify any missing facts, the exact clause for each reservation, and whether the defence is being provided while the investigation continues. Put questions in a numbered email so each answer can be tracked.
-
-Do not delay urgent mitigation because coverage is uncertain. Take reasonable steps to prevent further damage, photograph the condition first where safe, and keep invoices. Ask whether emergency work needs prior approval. Preserving the property and preserving your coverage position are usually connected duties.
-
-If the letter refers to an application answer or alleged misrepresentation, locate the original application and the information available when it was signed. Do not rewrite history. Explain what was known, when it was known, and which documents support that timeline.`,
-  },
-  {
-    slug: 'claims-made-vs-occurrence-cover',
-    title: 'Claims-Made vs Occurrence Insurance: The Difference Professionals Need to Know',
-    category: 'insurance',
-    summary: 'How policy timing works for professional and liability cover, including retroactive dates, reporting periods, and tail coverage.',
-    minutes: 11,
-    updated: '2026-12-12',
-    body: `Some liability policies respond when an incident occurs. Others respond when a claim is made and reported during the policy period. The distinction matters for professionals, consultants, directors, technology companies, and businesses that may face allegations years after their work.
-
-The labels are not enough. The policy definitions, retroactive date, reporting condition, and extended reporting options determine whether a future claim can be covered.
-
-## Occurrence-based cover
-
-An occurrence policy generally responds when the covered event occurs during the policy period, even if the claim is reported later, subject to the wording and any notice requirement. This can make long-tail risks easier to understand because the relevant date is connected to the incident.
-
-For example, if a covered injury occurred while an occurrence policy was active, a later claim may still be considered under that policy. You must still report it as soon as you know about it and follow the contract.
-
-## Claims-made cover
-
-A claims-made policy generally responds when the claim is first made against the insured and reported during the active policy period. The policy may also require that the event occurs after a retroactive date and that the insured had no prior knowledge of circumstances likely to lead to a claim.
-
-This structure can be common in professional liability and directors and officers cover. Keeping the policy continuously active becomes important because cancelling it can create a gap for future claims based on past work.
-
-## Retroactive dates
-
-The retroactive date is the earliest date from which an act, error, or event may be considered under the policy. A claim made today about work performed before the retroactive date may be excluded even if the policy is active now.
-
-When changing insurers, check that the new policy preserves the old retroactive date or provides an equivalent continuity provision. A cheaper quote with a later date can remove important past protection.
-
-## Tail or extended reporting cover
-
-Tail coverage, also called an extended reporting period, can allow claims to be reported after a claims-made policy ends for work or events that occurred before expiry. It does not usually create new cover for acts after the policy ends, and it may have a strict purchase deadline and high cost.
-
-Tail cover can matter when a business closes, a professional retires, a contract ends, or an insurer leaves the market. Ask who can buy it, how long it lasts, and whether the limit is shared with earlier claims.
-
-## Practical renewal checklist
-
-- Ask whether the policy is claims-made or occurrence-based.
-- Record the retroactive date and compare it with your first year of work.
-- Report circumstances that could lead to a claim when the policy requires it.
-- Never switch policies without comparing continuity wording.
-- Check the notice period for buying extended reporting cover.
-- Keep old policies, applications, endorsements, and certificates.
-- Confirm whether defence costs reduce the liability limit.
-
-Do not hide a known complaint while changing insurers. Prior knowledge exclusions can create a problem across both the old and new policy. Describe circumstances accurately and ask your broker or adviser how to notify them.
-
-Timing is part of coverage. For professional and liability risks, a policy that looks cheaper may be weaker if it starts the clock later or leaves no reporting protection after cancellation.
-
-## Build a continuity file before renewal
-
-Keep every prior policy, declaration, endorsement, application, notification, complaint, and certificate in one archive. Record each insurer's retroactive date, limit, deductible, defence-cost treatment, and extended-reporting deadline. A new broker should be able to see the chain of cover without guessing.
-
-When switching, ask the new insurer to confirm continuity in the quotation or endorsement, not only in a sales conversation. Tell the insurer about circumstances that could lead to a claim before the old policy ends. A known circumstance can be excluded by the new policy and may need to be reported under the old one.
-
-## A renewal comparison that catches gaps
-
-Place the old and new schedules side by side. Compare retroactive date, definition of claim, insured persons and entities, territorial limits, consent-to-settle wording, defence costs, sub-limits, exclusions, and reporting period. A lower premium is meaningful only after these features match the protection you need.`,
+Before escalation, create a one-page issue statement: the decision, clause, disputed fact, evidence, remedy requested, and deadline. This helps a regulator, ombudsman, or adviser understand the case quickly and reduces the risk that the central question is buried in a long narrative.`,
   },
 ];
