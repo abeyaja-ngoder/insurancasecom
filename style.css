@@ -16,3 +16,25 @@ footer{background:#111;color:#bbb;text-align:center;padding:28px 16px;margin-top
 @media(max-width:600px){.bar{gap:14px}.logo{width:100%}header{position:static}}
 .full li{margin-bottom:6px}.toc{border:1px solid var(--line);padding:10px 16px;margin:24px 0;font-size:16px}.toc ol{margin:8px 0 0;padding-left:22px}
 h2{scroll-margin-top:70px}.grid .tx h2{margin:0 0 8px;font-size:18px;border:0;padding:0}.guide{margin-top:32px;max-width:none}
+
+/* Home: top section */
+.top{display:grid;grid-template-columns:1fr 1.7fr 1fr;gap:16px;margin-bottom:28px;align-items:start}
+.top h2.sec{font-size:18px;margin:0 0 12px;position:relative}
+.sec::after{content:"";position:absolute;left:0;bottom:-2px;width:60px;height:2px;background:var(--bar)}
+.tr{display:flex;gap:12px;background:var(--card);margin-bottom:10px;color:var(--text);text-decoration:none}
+.th{width:88px;min-height:84px;flex:none;display:grid;place-items:center;font-size:30px;position:relative}
+.num{position:absolute;left:0;bottom:0;background:var(--bar);color:#fff;width:24px;height:24px;line-height:24px;text-align:center;font-size:13px;font-weight:700}
+.tt{align-self:center;padding:6px 8px 6px 0;font-weight:700;font-size:15px;line-height:1.3}
+.hero,.mini{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;color:#fff;text-decoration:none;padding:18px;margin-bottom:10px}
+.hero{min-height:470px}.mini{min-height:230px;padding-top:74px}
+.em{position:absolute;top:24px;right:24px;font-size:100px;line-height:1.1}.mini .em{font-size:44px;top:14px;right:14px}
+.hero h3{font-size:32px;line-height:1.15;margin:10px 0}.mini h3{font-size:18px;line-height:1.25;margin:8px 0}
+.hero p{margin:0 0 8px;font-size:16px}
+.tag{background:var(--bar);font-size:13px;font-weight:700;padding:1px 10px}
+.hero .meta,.mini .meta{color:#eee;font-size:13px}
+.tr:hover .tt,.hero:hover h3,.mini:hover h3{text-decoration:underline}
+.intro{background:var(--card);padding:18px 22px;margin-bottom:28px}
+.intro h1{display:inline;font-size:17px;line-height:1.7}.intro p{display:inline;color:var(--muted)}.intro a{font-weight:700;white-space:nowrap}
+@media(max-width:900px){.top{grid-template-columns:1fr}.col-top{order:-1}.hero{min-height:360px}.hero h3{font-size:26px}.hero .em{font-size:70px}.hero{padding-top:110px}}
+footer a{display:inline-block}
+.tx .meta{font-size:13px;margin:8px 0 0}
