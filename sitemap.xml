@@ -1,40 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.insurancase.com/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.insurancase.com/page.html?page=about</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.insurancase.com/page.html?page=editorial</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.insurancase.com/page.html?page=contact</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://www.insurancase.com/page.html?page=privacy</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.insurancase.com/page.html?page=terms</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.insurancase.com/page.html?page=disclaimer</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=policy-renewal-premium-increase</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=home-insurance-inventory-after-loss</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=additional-living-expense-coverage</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=named-perils-vs-open-perils</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=replacement-cost-estimate-home</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=insurance-exclusion-reading-method</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=small-business-business-interruption-waiting-period</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=certificate-of-insurance-holder-vs-additional-insured</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=auto-total-loss-gap-coverage</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=deductible-per-occurrence-vs-aggregate</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=travel-medical-assistance-not-insurance</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=pet-insurance-reimbursement-models</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=umbrella-insurance-underlying-limits</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=renters-insurance-landlord-policy</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=claim-denial-appeal-evidence</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=zero-based-budget-vs-pay-yourself-first</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=emergency-fund-size-by-risk</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=sinking-funds-irregular-expenses</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=paycheck-withholding-checkup</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=debt-avalanche-vs-snowball</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=refinance-break-even-costs</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=credit-freeze-vs-fraud-alert</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=overdraft-opt-in-explained</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=subscription-audit-method</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=emergency-fund-location</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=bond-duration-rate-risk</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=index-fund-tracking-difference</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=retirement-beneficiary-checkup</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=charitable-giving-due-diligence</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.insurancase.com/article.html?slug=household-financial-file-system</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://insurancase.com/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/burst-pipe-insurance-claim-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/underinsured-home-80-percent-rule-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/totaled-car-loan-gap-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/denied-surgery-claim-appeal-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/life-insurance-contestability-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/lost-baggage-airline-vs-travel-insurance-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/renters-theft-no-inventory-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/multi-car-crash-shared-fault-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/delivery-courier-personal-auto-policy-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/dog-bite-liability-limit-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/family-deductible-out-of-pocket-maximum-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/out-of-network-surprise-bill-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/long-term-disability-own-occupation-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/ex-spouse-life-insurance-beneficiary-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/life-insurance-grace-period-lapse-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/flood-and-sewer-backup-exclusion-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/house-fire-additional-living-expenses-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/small-car-claim-deductible-decision-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/telematics-driving-discount-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/travel-medical-emergency-pre-existing-condition-case-study.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/property.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/auto.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/health.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/life.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/travel.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/about.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/author.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/editorial-policy.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/privacy-policy.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/terms.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/disclaimer.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://insurancase.com/contact.html</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>

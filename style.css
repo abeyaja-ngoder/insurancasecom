@@ -1,0 +1,18 @@
+:root{color-scheme:light dark;--bg:#f4f4f4;--card:#fff;--text:#222;--muted:#5f5f5f;--line:#e3e3e3;--bar:#b53600;--link:#b53600}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--card:#1f1f1f;--text:#eee;--muted:#b4b4b4;--line:#3a3a3a;--link:#ff8a5c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 "Source Sans 3",system-ui,sans-serif}
+a{color:var(--link)}:focus-visible{outline:3px solid var(--link)}
+header{background:var(--bar);position:sticky;top:0}.bar{max-width:1200px;margin:auto;display:flex;gap:20px;padding:0 16px;height:52px;align-items:center;overflow-x:auto}
+.bar a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}.logo{margin-right:auto;font-size:20px}
+main{max-width:1200px;margin:20px auto;padding:0 16px}.full{max-width:780px;margin:auto;background:var(--card);padding:clamp(16px,4vw,32px)}
+h1{font-size:clamp(28px,6vw,36px);line-height:1.2}h2{font-size:22px;line-height:1.3;margin-top:32px;border-bottom:2px solid var(--line);padding-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);color:var(--text);text-decoration:none}.card:hover h3{text-decoration:underline}
+.img{height:150px;display:grid;place-items:center;font-size:60px}.tx{padding:12px}.tx h3{margin:0 0 8px;font-size:18px;line-height:1.3}.tx p,.meta{color:var(--muted);font-size:15px}
+.note{border-left:4px solid var(--bar);background:var(--bg);padding:10px 14px}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:16px}th,td{border:1px solid var(--line);padding:8px;text-align:left}
+footer{background:#111;color:#bbb;text-align:center;padding:28px 16px;margin-top:40px;font-size:14px}footer a{color:#fff;margin:0 10px;white-space:nowrap}
+.bar{flex-wrap:wrap;height:auto;min-height:52px;padding-top:8px;padding-bottom:8px;row-gap:4px;overflow:visible}
+@media(max-width:600px){.bar{gap:14px}.logo{width:100%}header{position:static}}
+.full li{margin-bottom:6px}.toc{border:1px solid var(--line);padding:10px 16px;margin:24px 0;font-size:16px}.toc ol{margin:8px 0 0;padding-left:22px}
+h2{scroll-margin-top:70px}.grid .tx h2{margin:0 0 8px;font-size:18px;border:0;padding:0}.guide{margin-top:32px;max-width:none}
